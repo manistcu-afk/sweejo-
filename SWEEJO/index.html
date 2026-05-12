@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SWEEJO FITNESS CENTRE – Unisex gym in your city. Strong & Fit. Premium gym equipment, personal training, and flexible memberships." />
+  <title>SWEEJO FITNESS CENTRE | Unisex Gym – Strong &amp; Fit</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+        <div class="logo-text">
+          <span class="logo-main">SWEEJO</span>
+          <span class="logo-sub">FITNESS CENTRE</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#membership" class="nav-link">Membership</a></li>
+        <li><a href="#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="appointment.html" class="nav-link btn-nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="nav-admin-btn" id="adminLink" aria-label="Admin Login">
+        <i class="fas fa-shield-alt"></i> Admin
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="images/hero_gym.jpg" alt="SWEEJO Fitness Centre Gym" class="hero-img" onerror="this.style.display='none'" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-fire"></i> Unisex Gym &nbsp;·&nbsp; Premium Fitness Experience
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-main">SWEEJO FITNESS<br>CENTRE</span>
+      </h1>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-actions">
+        <a href="appointment.html" class="btn btn-primary" id="heroBookBtn">
+          <i class="fas fa-calendar-check"></i> Book Appointment
+        </a>
+        <a href="#membership" class="btn btn-outline" id="heroJoinBtn">
+          <i class="fas fa-bolt"></i> Join Now
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ MEMBERSHIP ═══════════════════ -->
+  <section id="membership" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Pricing Plans</div>
+        <h2 class="section-title">Choose Your <span class="text-gold">Membership</span></h2>
+        <p class="section-subtitle">Flexible plans designed for every fitness goal – beginners to elite athletes</p>
+      </div>
+      <div class="membership-grid" id="membershipGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FACILITIES ═══════════════════ -->
+  <section id="facilities" class="section section-dark">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">World-Class <span class="text-gold">Facilities</span></h2>
+        <p class="section-subtitle">State-of-the-art equipment and expert-led programs to push your limits</p>
+      </div>
+      <div class="services-grid" id="facilitiesGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WHY US ═══════════════════ -->
+  <section id="why-us" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Why SWEEJO</div>
+        <h2 class="section-title">Why Choose <span class="text-gold">Us</span></h2>
+        <p class="section-subtitle">More than a gym – a community built on strength, discipline and results</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-icon"><i class="fas fa-user-shield"></i></div>
+          <h3>Expert Trainers</h3>
+          <p>Certified personal trainers who create customized workout plans tailored to your goals and fitness level.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon"><i class="fas fa-venus-mars"></i></div>
+          <h3>Unisex Environment</h3>
+          <p>A safe, welcoming and inclusive space for both men and women to train comfortably and confidently.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="why-icon"><i class="fas fa-clock"></i></div>
+          <h3>Flexible Hours</h3>
+          <p>Early morning to late evening sessions available. We work around your schedule, not the other way around.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="why-icon"><i class="fas fa-dumbbell"></i></div>
+          <h3>Premium Equipment</h3>
+          <p>Latest machines and free weights maintained to top condition for the safest and most effective workouts.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="why-icon"><i class="fas fa-apple-alt"></i></div>
+          <h3>Diet & Nutrition</h3>
+          <p>Professional diet consultation and nutrition guidance to complement your training and accelerate results.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="why-icon"><i class="fas fa-users"></i></div>
+          <h3>Community Spirit</h3>
+          <p>Join a thriving fitness community. Group classes, challenges and events to keep you motivated every day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TRAINERS ═══════════════════ -->
+  <section id="trainers" class="section section-dark">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Meet the Team</div>
+        <h2 class="section-title">Our Expert <span class="text-gold">Trainers</span></h2>
+        <p class="section-subtitle">Certified professionals dedicated to transforming your fitness journey</p>
+      </div>
+      <div class="trainers-grid" id="trainersGrid">
+        <!-- Injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SCHEDULE ═══════════════════ -->
+  <section id="schedule" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Timetable</div>
+        <h2 class="section-title">Class <span class="text-gold">Schedule</span></h2>
+        <p class="section-subtitle">Plan your week with our daily classes and training sessions</p>
+      </div>
+      <!-- Day filter tabs -->
+      <div class="schedule-tabs" id="scheduleTabs"></div>
+      <!-- Schedule grid -->
+      <div class="schedule-grid" id="scheduleGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ REVIEWS ═══════════════════ -->
+  <section id="reviews" class="reviews section section-dark">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title">What Our Members <span class="text-gold">Say</span></h2>
+        <p class="section-subtitle">Real results, real stories from our SWEEJO family</p>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Injected by JS -->
+      </div>
+      <div class="reviews-cta" data-aos="fade-up">
+        <p>Achieved your fitness goals with us? Share your journey!</p>
+        <a href="review.html" class="btn btn-outline">
+          <i class="fas fa-star"></i> Write a Review
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT / FOOTER ═══════════════════ -->
+  <footer id="contact" class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo">
+              <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+              <div class="logo-text">
+                <span class="logo-main">SWEEJO</span>
+                <span class="logo-sub">FITNESS CENTRE</span>
+              </div>
+            </div>
+            <p>Your premium unisex fitness destination. Train hard, stay strong, and achieve the body you deserve.</p>
+            <div class="footer-socials">
+              <a href="https://www.instagram.com/sweejofitnesscenter?igsh=NGw2c3E5OWwzZzZq" target="_blank" rel="noopener" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="https://wa.me/918344280240" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+              <a href="tel:+918344280240" aria-label="Call Us" class="social-link"><i class="fas fa-phone-alt"></i></a>
+              <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="YouTube" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#membership">Membership</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="appointment.html">Book Appointment</a></li>
+              <li><a href="review.html">Write a Review</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="#facilities">Weight Training</a></li>
+              <li><a href="#facilities">Cardio & Aerobics</a></li>
+              <li><a href="#facilities">Yoga & Zumba</a></li>
+              <li><a href="#facilities">CrossFit</a></li>
+              <li><a href="#facilities">Personal Training</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h4>Contact Us</h4>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p id="footerAddress">SWEEJO Fitness Centre, Main Street, Your City</p>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+918344280240" id="footerPhone">+91 83442 80240</a></p>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: 6:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 SWEEJO FITNESS CENTRE. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp + Call strip -->
+  <div class="float-contact-strip">
+    <a href="https://wa.me/918344280240" target="_blank" rel="noopener" class="float-btn float-wa" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+    <a href="tel:+918344280240" class="float-btn float-call" aria-label="Call Us">
+      <i class="fas fa-phone-alt"></i>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Success Popup -->
+  <div class="success-popup" id="successPopup">
+    <i class="fas fa-check-circle"></i>
+    <span id="successMsg">Done!</span>
+  </div>
+
+  <!-- ═══════════ ADMIN PASSWORD MODAL ═══════════ -->
+  <div class="admin-modal-bg" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalHeading">
+    <div class="admin-modal-card">
+      <!-- Glow ring -->
+      <div class="admin-modal-glow"></div>
+
+      <div class="admin-modal-logo">
+        <span class="admin-modal-icon"><i class="fas fa-dumbbell"></i></span>
+        <div>
+          <div class="admin-modal-brand">SWEEJO</div>
+          <div class="admin-modal-subbrand">FITNESS CENTRE</div>
+        </div>
+      </div>
+
+      <h2 class="admin-modal-heading" id="adminModalHeading">
+        <i class="fas fa-lock"></i> Admin Access
+      </h2>
+      <p class="admin-modal-sub">Enter the admin password to continue</p>
+
+      <div class="admin-modal-field">
+        <span class="admin-modal-field-icon"><i class="fas fa-key"></i></span>
+        <input
+          type="password"
+          id="adminModalPass"
+          class="admin-modal-input"
+          placeholder="Enter password"
+          autocomplete="current-password"
+          aria-label="Admin Password"
+        />
+        <button class="admin-modal-eye" id="adminModalEye" type="button" aria-label="Toggle password visibility">
+          <i class="fas fa-eye" id="adminModalEyeIcon"></i>
+        </button>
+      </div>
+
+      <div class="admin-modal-err" id="adminModalErr">
+        <i class="fas fa-exclamation-circle"></i> Incorrect password. Try again.
+      </div>
+
+      <div class="admin-modal-actions">
+        <button class="admin-modal-cancel" id="adminModalCancel" type="button">Cancel</button>
+        <button class="admin-modal-submit" id="adminModalSubmit" type="button">
+          <i class="fas fa-sign-in-alt"></i> Enter Dashboard
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Admin Panel — SWEEJO FITNESS CENTRE</title>
+  <link rel="stylesheet" href="admin.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ── LOGIN ── -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-card">
+    <div class="login-logo">
+      <i class="fas fa-dumbbell"></i>
+      <span>SWEEJO</span> FITNESS CENTRE
+    </div>
+    <h2>Admin Login</h2>
+    <p>Enter credentials to access the dashboard</p>
+    <form class="login-form" id="loginForm">
+      <div class="fg">
+        <label>Username</label>
+        <input type="text" id="adminUser" placeholder="admin" autocomplete="username"/>
+      </div>
+      <div class="fg">
+        <label>Password</label>
+        <input type="password" id="adminPass" placeholder="••••••••" autocomplete="current-password"/>
+      </div>
+      <div class="login-err" id="loginErr">Invalid username or password.</div>
+      <button type="submit" class="btn-login"><i class="fas fa-sign-in-alt"></i> Login</button>
+    </form>
+  </div>
+</div>
+
+<!-- ── SIDEBAR ── -->
+<aside class="admin-sidebar" id="adminSidebar">
+  <div class="sidebar-brand">
+    <i class="fas fa-dumbbell"></i>
+    <div class="logo-main">SWEEJO</div>
+    <div class="logo-sub">ADMIN PANEL</div>
+  </div>
+  <nav class="sidebar-nav">
+    <ul>
+      <li><a href="#" class="active" data-panel="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+      <li><a href="#" data-panel="appointments"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+      <li><a href="#" data-panel="reviews"><i class="fas fa-star"></i> Reviews</a></li>
+      <li><a href="#" data-panel="trainers"><i class="fas fa-user-tie"></i> Trainers</a></li>
+      <li><a href="#" data-panel="schedule"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+      <li><a href="#" data-panel="memberships"><i class="fas fa-id-card"></i> Memberships</a></li>
+      <li><a href="#" data-panel="facilities"><i class="fas fa-dumbbell"></i> Facilities</a></li>
+      <li><a href="#" data-panel="contact"><i class="fas fa-address-book"></i> Contact Info</a></li>
+    </ul>
+  </nav>
+  <div class="sidebar-footer">
+    <a href="index.html" target="_blank"><i class="fas fa-external-link-alt" style="color:var(--gold)"></i> View Website</a>
+  </div>
+</aside>
+
+<!-- ── MAIN ── -->
+<main class="admin-main" id="adminMain">
+  <div class="admin-topbar">
+    <h1 id="panelTitle">Dashboard</h1>
+    <div class="topbar-right">
+      <div class="topbar-user">
+        <div class="topbar-avatar">A</div>
+        Admin
+      </div>
+      <button class="btn-logout" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+    </div>
+  </div>
+
+  <div class="admin-content">
+
+    <!-- DASHBOARD -->
+    <div class="admin-panel active" id="panel-dashboard">
+      <div class="stat-cards">
+        <div class="stat-card">
+          <div class="stat-card-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-card-info"><strong id="statAppts">0</strong><span>Appointments</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon"><i class="fas fa-star"></i></div>
+          <div class="stat-card-info"><strong id="statReviews">0</strong><span>Reviews</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon"><i class="fas fa-id-card"></i></div>
+          <div class="stat-card-info"><strong id="statMemberships">3</strong><span>Plans</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon"><i class="fas fa-dumbbell"></i></div>
+          <div class="stat-card-info"><strong id="statFacilities">9</strong><span>Facilities</span></div>
+        </div>
+      </div>
+      <div class="panel-header"><h2>Recent Appointments</h2></div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Name</th><th>Phone</th><th>Date</th><th>Time</th><th>Type</th><th>Status</th></tr></thead>
+          <tbody id="dashApptTable"><tr><td colspan="6" style="text-align:center;color:var(--grey);padding:32px">No appointments yet.</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- APPOINTMENTS -->
+    <div class="admin-panel" id="panel-appointments">
+      <div class="panel-header">
+        <h2>All Appointments</h2>
+        <button class="btn-add" id="exportAppts"><i class="fas fa-download"></i> Export CSV</button>
+      </div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Name</th><th>Phone</th><th>Date</th><th>Time</th><th>Type</th><th>Message</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="apptTableBody"><tr><td colspan="8" style="text-align:center;color:var(--grey);padding:32px">No appointments yet.</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="admin-panel" id="panel-reviews">
+      <div class="panel-header"><h2>Customer Reviews</h2></div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Name</th><th>Goal</th><th>Rating</th><th>Review</th><th>Featured</th><th>Actions</th></tr></thead>
+          <tbody id="reviewsTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TRAINERS -->
+    <div class="admin-panel" id="panel-trainers">
+      <div class="panel-header">
+        <h2>Our Trainers</h2>
+        <button class="btn-add" id="addTrainerBtn"><i class="fas fa-plus"></i> Add Trainer</button>
+      </div>
+      <div class="mgmt-grid" id="trainersAdminGrid"></div>
+    </div>
+
+    <!-- SCHEDULE -->
+    <div class="admin-panel" id="panel-schedule">
+      <div class="panel-header">
+        <h2>Class Schedule</h2>
+        <button class="btn-add" id="addScheduleBtn"><i class="fas fa-plus"></i> Add Class</button>
+      </div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Day</th><th>Time</th><th>Class</th><th>Trainer</th><th>Duration</th><th>Actions</th></tr></thead>
+          <tbody id="scheduleTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- MEMBERSHIPS -->
+    <div class="admin-panel" id="panel-memberships">
+      <div class="panel-header">
+        <h2>Membership Plans</h2>
+        <button class="btn-add" id="addMembershipBtn"><i class="fas fa-plus"></i> Add Plan</button>
+      </div>
+      <div class="mgmt-grid" id="membershipsAdminGrid"></div>
+    </div>
+
+    <!-- FACILITIES -->
+    <div class="admin-panel" id="panel-facilities">
+      <div class="panel-header">
+        <h2>Facilities</h2>
+        <button class="btn-add" id="addFacilityBtn"><i class="fas fa-plus"></i> Add Facility</button>
+      </div>
+      <div class="mgmt-grid" id="facilitiesAdminGrid"></div>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="admin-panel" id="panel-contact">
+      <div class="panel-header"><h2>Contact Information</h2></div>
+      <div class="contact-form">
+        <div class="fg"><label>Phone Number</label><input type="text" id="contactPhone" placeholder="+91 99999 99999"/></div>
+        <div class="fg"><label>Address</label><textarea id="contactAddress" rows="2" placeholder="Full address..."></textarea></div>
+        <div class="fg"><label>Working Hours</label><input type="text" id="contactHours" placeholder="Mon-Sat: 5AM-10PM | Sun: 6AM-8PM"/></div>
+        <div class="fg"><label>Hero Tagline</label><input type="text" id="heroTaglineInput" placeholder="UNISEX GYM | STRONG & FIT"/></div>
+        <button class="btn-save" id="saveContactBtn" style="margin-top:8px"><i class="fas fa-save"></i> Save Changes</button>
+        <div id="contactSaved" style="color:var(--gold);margin-top:12px;font-weight:600;display:none"><i class="fas fa-check-circle"></i> Saved successfully!</div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- ── MODALS ── -->
+<!-- Membership Modal -->
+<div class="modal-bg" id="membershipModal">
+  <div class="modal-box">
+    <h3 id="membershipModalTitle">Add Plan</h3>
+    <input type="hidden" id="membershipEditIdx" value="-1"/>
+    <div class="fg"><label>Icon (FontAwesome)</label><input type="text" id="mIcon" placeholder="fas fa-bolt"/></div>
+    <div class="fg"><label>Plan Name</label><input type="text" id="mName" placeholder="Elite"/></div>
+    <div class="fg"><label>Price</label><input type="text" id="mPrice" placeholder="₹1,799"/></div>
+    <div class="fg"><label>Period</label><input type="text" id="mPeriod" placeholder="per month"/></div>
+    <div class="fg"><label>Featured (Popular badge)</label>
+      <select id="mFeatured"><option value="false">No</option><option value="true">Yes</option></select>
+    </div>
+    <div class="fg"><label>Features (one per line)</label><textarea id="mFeatures" rows="5" placeholder="Full Gym Access&#10;Unlimited Classes&#10;Diet Plan"></textarea></div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="closeMembershipModal">Cancel</button>
+      <button class="btn-save" id="saveMembershipBtn">Save Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Facility Modal -->
+<div class="modal-bg" id="facilityModal">
+  <div class="modal-box">
+    <h3 id="facilityModalTitle">Add Facility</h3>
+    <input type="hidden" id="facilityEditIdx" value="-1"/>
+    <div class="fg"><label>Icon (FontAwesome)</label><input type="text" id="fIcon" placeholder="fas fa-dumbbell"/></div>
+    <div class="fg"><label>Title</label><input type="text" id="fTitle" placeholder="Weight Training"/></div>
+    <div class="fg"><label>Description</label><textarea id="fDesc" rows="3" placeholder="Description..."></textarea></div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="closeFacilityModal">Cancel</button>
+      <button class="btn-save" id="saveFacilityBtn">Save Facility</button>
+    </div>
+  </div>
+</div>
+
+<!-- Trainer Modal -->
+<div class="modal-bg" id="trainerModal">
+  <div class="modal-box">
+    <h3 id="trainerModalTitle">Add Trainer</h3>
+    <input type="hidden" id="trainerEditIdx" value="-1"/>
+    <div class="fg"><label>Full Name *</label><input type="text" id="tName" placeholder="e.g. Raj Kumar"/></div>
+    <div class="fg"><label>Role / Title *</label><input type="text" id="tRole" placeholder="e.g. Head Trainer"/></div>
+    <div class="fg"><label>Specialty</label><input type="text" id="tSpecialty" placeholder="e.g. Strength & Conditioning"/></div>
+    <div class="fg"><label>Experience</label><input type="text" id="tExperience" placeholder="e.g. 8 Years"/></div>
+    <!-- Photo Upload Section -->
+    <div class="fg">
+      <label>Upload Photo from Device</label>
+      <div class="photo-upload-area" id="photoUploadArea">
+        <i class="fas fa-cloud-upload-alt"></i>
+        <span>Click or drag a photo here</span>
+        <input type="file" id="tPhotoFile" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer"/>
+      </div>
+    </div>
+    <div class="fg">
+      <label>— OR — Photo URL</label>
+      <input type="url" id="tPhoto" placeholder="https://... (paste a direct image link)"/>
+    </div>
+    <div id="tPhotoPreviewWrap" style="margin-bottom:16px;display:none">
+      <label style="font-size:.82rem;color:rgba(255,255,255,.6);font-weight:600;display:block;margin-bottom:8px">Photo Preview</label>
+      <div style="display:flex;align-items:center;gap:14px">
+        <img id="tPhotoPreview" src="" alt="Preview" style="width:80px;height:80px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)"/>
+        <button type="button" id="clearPhotoBtn" style="background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.3);color:#f87171;padding:6px 14px;border-radius:8px;font-size:.82rem;cursor:pointer"><i class="fas fa-trash"></i> Remove</button>
+      </div>
+    </div>
+    <div class="fg"><label>Bio *</label><textarea id="tBio" rows="4" placeholder="Describe the trainer's background, certifications and achievements..."></textarea></div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="closeTrainerModal">Cancel</button>
+      <button class="btn-save" id="saveTrainerBtn"><i class="fas fa-save"></i> Save Trainer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Schedule Modal -->
+<div class="modal-bg" id="scheduleModal">
+  <div class="modal-box">
+    <h3 id="scheduleModalTitle">Add Class</h3>
+    <input type="hidden" id="scheduleEditIdx" value="-1"/>
+    <div class="fg">
+      <label>Day *</label>
+      <select id="sDay">
+        <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+      </select>
+    </div>
+    <div class="fg"><label>Time *</label><input type="text" id="sTime" placeholder="e.g. 6:00 AM – 7:00 AM"/></div>
+    <div class="fg"><label>Class Name *</label><input type="text" id="sClass" placeholder="e.g. Morning Yoga"/></div>
+    <div class="fg"><label>Trainer</label><input type="text" id="sTrainer" placeholder="e.g. Preethi S."/></div>
+    <div class="fg"><label>Duration</label><input type="text" id="sDuration" placeholder="e.g. 60 min"/></div>
+    <div class="fg">
+      <label>Category</label>
+      <select id="sCategory">
+        <option>Yoga</option><option>Strength</option><option>Cardio</option>
+        <option>HIIT</option><option>Zumba</option><option>CrossFit</option>
+        <option>Nutrition</option><option>General</option>
+      </select>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-cancel" id="closeScheduleModal">Cancel</button>
+      <button class="btn-save" id="saveScheduleBtn"><i class="fas fa-save"></i> Save Class</button>
+    </div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

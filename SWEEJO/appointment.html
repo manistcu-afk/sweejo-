@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book your appointment at SWEEJO FITNESS CENTRE. Fill in your details and we'll confirm your slot." />
+  <title>Book Appointment | SWEEJO FITNESS CENTRE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .appt-page{
+      min-height:100vh;padding:120px 0 80px;
+      position:relative;
+      background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1920&q=80');
+      background-size:cover;background-position:center;background-attachment:fixed;
+    }
+    .appt-page::before{
+      content:'';position:absolute;inset:0;
+      background:linear-gradient(160deg,rgba(3,2,0,.93) 0%,rgba(6,4,0,.88) 100%);
+      backdrop-filter:blur(3px);
+    }
+    .appt-page > .container{position:relative;z-index:1}
+    .appt-page-header{text-align:center;margin-bottom:56px}
+    .appt-page-header .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-glow);border:1px solid var(--border);color:var(--gold);font-size:.8rem;font-weight:600;padding:8px 20px;border-radius:50px;margin-bottom:20px;letter-spacing:.08em}
+    .appt-page-header h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:900;margin-bottom:14px}
+    .appt-page-header p{color:var(--grey);max-width:520px;margin:0 auto}
+    .appt-page-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
+    .appt-info-card{
+      background:rgba(15,10,5,.60);
+      backdrop-filter:blur(16px);
+      -webkit-backdrop-filter:blur(16px);
+      border:1px solid rgba(201,168,76,.25);
+      border-radius:20px;padding:36px;
+    }
+    .appt-info-card h3{font-size:1.25rem;font-weight:800;color:var(--gold);margin-bottom:24px}
+    .info-item{display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+    .info-item:last-child{border-bottom:none}
+    .info-icon{width:42px;height:42px;background:var(--gold-glow);border:1px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0}
+    .info-text strong{display:block;font-size:.9rem;font-weight:700;color:#fff;margin-bottom:3px}
+    .info-text span{font-size:.85rem;color:var(--grey)}
+    .back-link{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.9rem;font-weight:600;margin-bottom:32px;transition:var(--transition)}
+    .back-link:hover{gap:12px}
+    /* Glassmorphism form card */
+    .appointment-form-card{
+      background:rgba(15,10,5,.62)!important;
+      backdrop-filter:blur(18px)!important;
+      -webkit-backdrop-filter:blur(18px)!important;
+      border:1px solid rgba(201,168,76,.3)!important;
+    }
+    @media(max-width:768px){.appt-page-grid{grid-template-columns:1fr;gap:32px}}
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+        <div class="logo-text">
+          <span class="logo-main">SWEEJO</span>
+          <span class="logo-sub">FITNESS CENTRE</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#membership" class="nav-link">Membership</a></li>
+        <li><a href="index.html#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="index.html#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        <li><a href="appointment.html" class="nav-link btn-nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="appt-page">
+    <div class="container">
+      <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+      <div class="appt-page-header">
+        <div class="hero-badge"><i class="fas fa-calendar-check"></i> Easy Booking</div>
+        <h1>Book Your <span class="text-gold">Appointment</span></h1>
+        <p>Schedule a session, consultation, or trial class. We'll confirm within 2 hours.</p>
+      </div>
+      <div class="appt-page-grid">
+        <!-- Info Card -->
+        <div class="appt-info-card" data-aos="fade-right">
+          <h3><i class="fas fa-info-circle"></i> Booking Info</h3>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="info-text">
+              <strong>Call Us</strong>
+              <span id="infoPhone">+91 83442 80240</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="info-text">
+              <strong>Visit Us</strong>
+              <span id="infoAddress">SWEEJO Fitness Centre, Main Street, Your City</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div class="info-text">
+              <strong>Working Hours</strong>
+              <span>Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: 6:00 AM – 8:00 PM</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-check-circle"></i></div>
+            <div class="info-text">
+              <strong>Confirmation</strong>
+              <span>We confirm all appointments within 2 hours via phone/WhatsApp</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-gift"></i></div>
+            <div class="info-text">
+              <strong>Free Trial</strong>
+              <span>First-time visitors get a free 1-day trial session</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Card -->
+        <div class="appointment-form-card" data-aos="fade-left">
+          <form id="appointmentForm" class="appt-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptName">Full Name *</label>
+                <input type="text" id="apptName" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="apptPhone">Phone Number *</label>
+                <input type="tel" id="apptPhone" name="phone" placeholder="98XXX XXXXX" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptDate">Preferred Date *</label>
+                <input type="date" id="apptDate" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="apptTime">Preferred Time *</label>
+                <select id="apptTime" name="time" required>
+                  <option value="">Select Time Slot</option>
+                  <option>5:00 AM – 6:00 AM (Early Morning)</option>
+                  <option>6:00 AM – 7:00 AM (Morning)</option>
+                  <option>7:00 AM – 8:00 AM (Morning)</option>
+                  <option>8:00 AM – 9:00 AM (Morning)</option>
+                  <option>9:00 AM – 10:00 AM (Mid-Morning)</option>
+                  <option>4:00 PM – 5:00 PM (Evening)</option>
+                  <option>5:00 PM – 6:00 PM (Evening)</option>
+                  <option>6:00 PM – 7:00 PM (Evening)</option>
+                  <option>7:00 PM – 8:00 PM (Evening)</option>
+                  <option>8:00 PM – 9:00 PM (Night)</option>
+                  <option>9:00 PM – 10:00 PM (Night)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="apptType">Appointment Type</label>
+              <select id="apptType" name="type">
+                <option value="">Select Type</option>
+                <option>Free Trial Session</option>
+                <option>Personal Training Consultation</option>
+                <option>Membership Enquiry</option>
+                <option>Diet & Nutrition Consultation</option>
+                <option>Group Class Registration</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apptMessage">Message / Special Requirements</label>
+              <textarea id="apptMessage" name="message" rows="3" placeholder="Tell us about your fitness goals or any specific requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="apptSubmitBtn">
+              <i class="fas fa-calendar-check"></i> Confirm Appointment
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Success Popup -->
+  <div class="success-popup" id="successPopup">
+    <i class="fas fa-check-circle"></i>
+    <span>Appointment Request Sent!</span>
+  </div>
+
+  <!-- Floating WhatsApp + Call strip -->
+  <div class="float-contact-strip">
+    <a href="https://wa.me/918344280240" target="_blank" rel="noopener" class="float-btn float-wa" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+    </a>
+    <a href="tel:+918344280240" class="float-btn float-call" aria-label="Call Us">
+      <i class="fas fa-phone-alt"></i><span>Call Now</span>
+    </a>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    // Navbar hamburger
+    document.getElementById('hamburger').addEventListener('click',()=>{
+      document.getElementById('navLinks').classList.toggle('open');
+      document.getElementById('hamburger').classList.toggle('active');
+    });
+
+    // AOS init
+    document.addEventListener('DOMContentLoaded',()=>{
+      document.querySelectorAll('[data-aos]').forEach(el=>{
+        const obs=new IntersectionObserver(entries=>{
+          entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('aos-animate')});
+        },{threshold:0.12});
+        obs.observe(el);
+      });
+    });
+
+    // Min date = today
+    const dateInput = document.getElementById('apptDate');
+    if(dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+
+    // Load contact info from storage
+    function loadContactInfo(){
+      try{
+        const data = JSON.parse(localStorage.getItem('sweejo_data'));
+        if(data && data.contact){
+          const p = document.getElementById('infoPhone');
+          const a = document.getElementById('infoAddress');
+          if(p && data.contact.phone) p.textContent = data.contact.phone;
+          if(a && data.contact.address) a.textContent = data.contact.address;
+        }
+      }catch(e){}
+    }
+    loadContactInfo();
+
+    // Form submit
+    const apptForm = document.getElementById('appointmentForm');
+    const popup = document.getElementById('successPopup');
+    if(apptForm){
+      apptForm.addEventListener('submit', e=>{
+        e.preventDefault();
+        const btn = document.getElementById('apptSubmitBtn');
+        btn.disabled = true;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+        setTimeout(()=>{
+          const appts = JSON.parse(localStorage.getItem('sweejo_appointments')||'[]');
+          appts.push({
+            id: Date.now(),
+            name: apptForm.name.value,
+            phone: apptForm.phone.value,
+            date: apptForm.date.value,
+            time: apptForm.time.value,
+            type: apptForm.type.value,
+            message: apptForm.message.value,
+            status: 'Pending',
+            createdAt: new Date().toISOString()
+          });
+          localStorage.setItem('sweejo_appointments', JSON.stringify(appts));
+          apptForm.reset();
+          btn.disabled = false;
+          btn.innerHTML = '<i class="fas fa-calendar-check"></i> Confirm Appointment';
+          popup.classList.add('show');
+          setTimeout(()=>popup.classList.remove('show'), 4000);
+        }, 1200);
+      });
+    }
+  </script>
+</body>
+</html>

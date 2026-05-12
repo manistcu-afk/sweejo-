@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "tagline": "UNISEX GYM | STRONG & FIT"
+  },
+  "contact": {
+    "phone": "+91 83442 80240",
+    "address": "SWEEJO Fitness Centre, Main Street, Your City",
+    "hours": "Mon-Sat: 5:00 AM - 10:00 PM | Sunday: 6:00 AM - 8:00 PM"
+  },
+  "memberships": [
+    {
+      "icon": "fas fa-seedling",
+      "name": "Starter",
+      "price": "₹999",
+      "period": "per month",
+      "featured": false,
+      "features": ["Access to Gym Floor", "Cardio Equipment", "2 Group Classes/Week", "Locker Access", "Basic Diet Tips"]
+    },
+    {
+      "icon": "fas fa-bolt",
+      "name": "Elite",
+      "price": "₹1,799",
+      "period": "per month",
+      "featured": true,
+      "features": ["Full Gym Access (All Time)", "Unlimited Group Classes", "4 Personal Training Sessions", "Diet & Nutrition Plan", "Locker + Towel Service", "Body Composition Analysis"]
+    },
+    {
+      "icon": "fas fa-crown",
+      "name": "Premium",
+      "price": "₹2,999",
+      "period": "per month",
+      "featured": false,
+      "features": ["All Elite Benefits", "Unlimited PT Sessions", "Priority Booking", "Dedicated Trainer", "Supplement Guidance", "Monthly Progress Report", "Bring a Guest (2x/month)"]
+    }
+  ],
+  "facilities": [
+    { "icon": "fas fa-dumbbell", "title": "Weight Training", "desc": "Full range of free weights, barbells, and machine-based resistance training for building strength and muscle." },
+    { "icon": "fas fa-running", "title": "Cardio Zone", "desc": "Treadmills, ellipticals, rowing machines, and bikes for effective fat-burning cardiovascular workouts." },
+    { "icon": "fas fa-pray", "title": "Yoga & Meditation", "desc": "Daily yoga sessions in a calm, dedicated studio to improve flexibility, balance and mental wellness." },
+    { "icon": "fas fa-music", "title": "Zumba & Aerobics", "desc": "High-energy group dance fitness classes that are fun, social and incredibly effective for weight loss." },
+    { "icon": "fas fa-fire-alt", "title": "CrossFit & HIIT", "desc": "Intense functional training programs designed for maximum calorie burn and athletic performance." },
+    { "icon": "fas fa-apple-alt", "title": "Diet Consultation", "desc": "Professional nutritionist available for customized meal plans and supplement guidance." },
+    { "icon": "fas fa-spa", "title": "Steam & Sauna", "desc": "Post-workout recovery with steam room and sauna facilities to relax muscles and boost recovery." },
+    { "icon": "fas fa-user-friends", "title": "Personal Training", "desc": "One-on-one sessions with certified trainers to accelerate results and ensure proper technique." },
+    { "icon": "fas fa-shield-alt", "title": "Women's Section", "desc": "Dedicated, private women-only section with all equipment and trained female instructors available." }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Anita Rao", "goal": "Weight Loss", "rating": 5, "text": "Lost 12kg in 3 months! The trainers here are incredibly motivating and supportive. Best gym experience ever!", "featured": true },
+    { "id": 2, "name": "Karthik M.", "goal": "Muscle Gain", "rating": 5, "text": "Gained 8kg of solid muscle in 4 months. The equipment is premium and the trainers know exactly what they're doing.", "featured": true },
+    { "id": 3, "name": "Priya S.", "goal": "Yoga", "rating": 5, "text": "The yoga and zumba classes here are absolutely amazing. I feel refreshed every single session. Highly recommended!", "featured": true },
+    { "id": 4, "name": "Ravi Kumar", "goal": "CrossFit", "rating": 4, "text": "Excellent CrossFit program and coaches. The HIIT sessions are tough but the results speak for themselves!", "featured": true },
+    { "id": 5, "name": "Deepa N.", "goal": "General Fitness", "rating": 5, "text": "As a woman, I felt completely safe and welcome here. The ladies section is clean and well-equipped. Great gym!", "featured": true },
+    { "id": 6, "name": "Arjun P.", "goal": "Personal Training", "rating": 5, "text": "My personal trainer is exceptional – customized my entire program and diet. 10kg down and feeling stronger than ever.", "featured": true }
+  ],
+  "appointments": [],
+  "admin": {
+    "username": "admin",
+    "password": "sweejo2025"
+  }
+}
